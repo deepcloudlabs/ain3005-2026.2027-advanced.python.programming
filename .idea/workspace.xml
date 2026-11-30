@@ -5,7 +5,17 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="f5ca9f31-487d-4cb7-bc39-6f9c4d16683d" name="Changes" comment="">
-      <change beforePath="$PROJECT_DIR$/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Requirements.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/module08/hr-api-client.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/module08/hr-api-fastapi.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/module08/hr-api.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/module08/hr-react/package.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/module08/hr-react/public/manifest.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/module08/hr-react/public/robots.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/module08/hr-react/src/model/employee.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/module08/hr-react/src/reducers/hr-reducer.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/module08/hr-react/src/utils/api-utils.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/module08/hr-react/src/utils/sorting-utils.js" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -25,16 +35,16 @@
       <entry key="S10" value="1.0" />
       <entry key="S30" value="1.0" />
       <entry key="S60" value="1.0" />
-      <entry key="M2" value="1.0" />
-      <entry key="M5" value="1.0" />
-      <entry key="M10" value="1.0" />
-      <entry key="M15" value="1.0" />
-      <entry key="M30" value="1.0" />
-      <entry key="H1" value="1.0" />
-      <entry key="H2" value="1.0" />
-      <entry key="H4" value="1.0" />
-      <entry key="D1" value="1.0" />
-      <entry key="W1" value="1.0" />
+      <entry key="M2" value="1.0000000012612633" />
+      <entry key="M5" value="1.000275627349058" />
+      <entry key="M10" value="1.0166020284621482" />
+      <entry key="M15" value="1.06507898477627" />
+      <entry key="M30" value="1.255105830541503" />
+      <entry key="H1" value="1.5050800238986914" />
+      <entry key="H2" value="1.7106898225658587" />
+      <entry key="H4" value="1.8430242123248055" />
+      <entry key="D1" value="1.9719412358481647" />
+      <entry key="W1" value="1.9959425490314553" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
@@ -56,23 +66,23 @@
       <entry key="W1" value="0.0" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.003852471501927183" />
-      <entry key="MS500" value="0.32896363125725203" />
-      <entry key="S2" value="0.7573331579384879" />
-      <entry key="S5" value="0.8947769516844151" />
-      <entry key="S10" value="0.9459265043778058" />
-      <entry key="S30" value="0.9816404927760075" />
-      <entry key="S60" value="0.9907777211746374" />
-      <entry key="M2" value="0.9953781799771569" />
-      <entry key="M5" value="0.9981487023068046" />
-      <entry key="M10" value="0.9990739223434894" />
-      <entry key="M15" value="0.9993825195653258" />
-      <entry key="M30" value="0.9996912121076816" />
-      <entry key="H1" value="0.999845594133255" />
-      <entry key="H2" value="0.999922794086251" />
-      <entry key="H4" value="0.9999613962980025" />
-      <entry key="D1" value="0.9999935659461754" />
-      <entry key="W1" value="0.9999990808469191" />
+      <entry key="MS100" value="5.6857586240789294E-9" />
+      <entry key="MS500" value="0.022436632978491175" />
+      <entry key="S2" value="0.3870253579126661" />
+      <entry key="S5" value="0.6840624765737444" />
+      <entry key="S10" value="0.8270806953216503" />
+      <entry key="S30" value="0.9386765347214466" />
+      <entry key="S60" value="0.9688532059715995" />
+      <entry key="M2" value="0.9843034127966108" />
+      <entry key="M5" value="0.9939666656846154" />
+      <entry key="M10" value="1.0134274376735193" />
+      <entry key="M15" value="1.062931545241836" />
+      <entry key="M30" value="1.2539728740316465" />
+      <entry key="H1" value="1.504474806134792" />
+      <entry key="H2" value="1.710371303130543" />
+      <entry key="H4" value="1.8428598347901903" />
+      <entry key="D1" value="1.9719130088390313" />
+      <entry key="W1" value="1.9959384945086731" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo"><![CDATA[{
@@ -87,26 +97,34 @@
   <component name="PropertiesComponent"><![CDATA[{
   "keyToString": {
     "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "Python.hr-api.executor": "Run",
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "RunOnceActivity.git.unshallow": "true",
     "RunOnceActivity.typescript.service.memoryLimit.init": "true",
     "git-widget-placeholder": "main",
-    "last_opened_file_path": "D:/var/GitHub/ain3005-2026.2027-advanced.python.programming/module05",
+    "last_opened_file_path": "D:/var/GitHub/ain3005-2026.2027-advanced.python.programming/module08",
     "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.jshint": "true",
     "node.js.detected.package.tslint": "true",
     "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.jshint": "",
     "node.js.selected.package.tslint": "(autodetect)",
     "nodejs_package_manager_path": "npm",
+    "npm.dev.executor": "Run",
     "python.packages.toolwindow.project.migrated.to.right.top.v2": "true"
   }
 }]]></component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
+      <recent name="D:\var\GitHub\ain3005-2026.2027-advanced.python.programming\module08" />
       <recent name="D:\var\GitHub\ain3005-2026.2027-advanced.python.programming\module05" />
       <recent name="D:\var\GitHub\ain3005-2026.2027-advanced.python.programming" />
     </key>
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="D:\var\GitHub\ain3005-2026.2027-advanced.python.programming" />
+    </key>
   </component>
-  <component name="RunManager">
+  <component name="RunManager" selected="Python.hr-api">
     <configuration default="true" type="DjangoTestsConfigurationType">
       <module name="ain3005-2026-2027-advanced-python-programming" />
       <option name="ENV_FILES" value="" />
@@ -147,6 +165,31 @@
       <option name="RUN_TOOL" value="" />
       <option name="RUN_AS_SCRIPT" value="" />
       <option name="SCRIPT_NAME" value="" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration name="hr-api" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="ain3005-2026-2027-advanced-python-programming" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/module08" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
+      <option name="RUN_TOOL" value="" />
+      <option name="RUN_AS_SCRIPT" value="" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/module08/hr-api.py" />
       <option name="PARAMETERS" value="" />
       <option name="SHOW_COMMAND_LINE" value="false" />
       <option name="EMULATE_TERMINAL" value="false" />
@@ -269,6 +312,22 @@
       <option name="docutils_open_in_browser" value="false" />
       <method v="2" />
     </configuration>
+    <configuration name="dev" type="js.build_tools.npm" temporary="true" nameIsGenerated="true">
+      <package-json value="$PROJECT_DIR$/module08/hr-react/package.json" />
+      <command value="run" />
+      <scripts>
+        <script value="dev" />
+      </scripts>
+      <node-interpreter value="project" />
+      <envs />
+      <method v="2" />
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Python.hr-api" />
+        <item itemvalue="npm.dev" />
+      </list>
+    </recent_temporary>
   </component>
   <component name="SharedIndexes">
     <attachedChunks>
@@ -285,11 +344,26 @@
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
       <updated>1796031617705</updated>
-      <workItem from="1796031618793" duration="2638000" />
+      <workItem from="1796031618793" duration="5046000" />
     </task>
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
     <option name="version" value="3" />
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <breakpoints>
+        <line-breakpoint enabled="true" suspend="NONE" type="python-line">
+          <url>file://$PROJECT_DIR$/module08/hr-api-fastapi.py</url>
+          <line>3</line>
+          <placement>INTER_LINE</placement>
+          <option name="timeStamp" value="2" />
+        </line-breakpoint>
+      </breakpoints>
+    </breakpoint-manager>
+  </component>
+  <component name="com.intellij.coverage.CoverageDataManagerImpl">
+    <SUITE FILE_PATH="coverage/ain3005_2026_2027_advanced_python_programming$hr_api.coverage" NAME="hr-api Coverage Results" MODIFIED="1796037697175" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/module08" />
   </component>
 </project>
