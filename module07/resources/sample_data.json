@@ -1,0 +1,290 @@
+{
+  "accounts": [
+    {
+      "_id": "BE62557728181161",
+      "balance": 1000000,
+      "status": "ACTIVE"
+    },
+    {
+      "_id": "BE13549886475839",
+      "balance": 2000000,
+      "status": "CLOSED"
+    },
+    {
+      "_id": "BE42131139281554",
+      "balance": 3000000,
+      "status": "BLOCKED"
+    },
+    {
+      "_id": "BE32953183352702",
+      "balance": 4000000,
+      "status": "ACTIVE"
+    },
+    {
+      "_id": "BE27817995458973",
+      "balance": 5000000,
+      "status": "CLOSED"
+    },
+    {
+      "_id": "BE95897317372358",
+      "balance": 6000000,
+      "status": "BLOCKED"
+    }
+  ],
+  "countries": [
+    {
+      "_id": "TUR",
+      "name": "Turkey",
+      "continent": "Asia",
+      "population": 66591000,
+      "cities": [
+        {
+          "name": "Istanbul",
+          "population": 8787958
+        },
+        {
+          "name": "Ankara",
+          "population": 3038159
+        }
+      ]
+    },
+    {
+      "_id": "CHN",
+      "name": "China",
+      "continent": "Asia",
+      "population": 1277558000,
+      "cities": [
+        {
+          "name": "Shanghai",
+          "population": 9696300
+        }
+      ]
+    },
+    {
+      "_id": "JPN",
+      "name": "Japan",
+      "continent": "Asia",
+      "population": 126714000,
+      "cities": [
+        {
+          "name": "Tokyo",
+          "population": 7980230
+        }
+      ]
+    },
+    {
+      "_id": "FRA",
+      "name": "France",
+      "continent": "Europe",
+      "population": 60000000,
+      "cities": [
+        {
+          "name": "Paris",
+          "population": 2125246
+        }
+      ]
+    },
+    {
+      "_id": "GBR",
+      "name": "United Kingdom",
+      "continent": "Europe",
+      "population": 60000000,
+      "cities": [
+        {
+          "name": "London",
+          "population": 7285000
+        }
+      ]
+    },
+    {
+      "_id": "ESP",
+      "name": "Spain",
+      "continent": "Europe",
+      "population": 39441700,
+      "cities": [
+        {
+          "name": "Madrid",
+          "population": 2879052
+        }
+      ]
+    },
+    {
+      "_id": "EGY",
+      "name": "Egypt",
+      "continent": "Africa",
+      "population": 68470000,
+      "cities": [
+        {
+          "name": "Cairo",
+          "population": 6789479
+        }
+      ]
+    },
+    {
+      "_id": "CHL",
+      "name": "Chile",
+      "continent": "South America",
+      "population": 15211000,
+      "cities": [
+        {
+          "name": "Santiago",
+          "population": 4703954
+        }
+      ]
+    }
+  ],
+  "movies": [
+    {
+      "_id": 1,
+      "title": "Alien",
+      "year": 1979,
+      "genres": [
+        {
+          "name": "Horror"
+        },
+        {
+          "name": "Sci-Fi"
+        }
+      ],
+      "directors": [
+        "Ridley Scott"
+      ]
+    },
+    {
+      "_id": 2,
+      "title": "Arrival",
+      "year": 2016,
+      "genres": [
+        {
+          "name": "Sci-Fi"
+        },
+        {
+          "name": "Drama"
+        }
+      ],
+      "directors": [
+        "Denis Villeneuve"
+      ]
+    },
+    {
+      "_id": 3,
+      "title": "Monty Python and the Holy Grail",
+      "year": 1975,
+      "genres": [
+        {
+          "name": "Comedy"
+        }
+      ],
+      "directors": [
+        "Terry Gilliam",
+        "Terry Jones"
+      ]
+    },
+    {
+      "_id": 4,
+      "title": "The Matrix",
+      "year": 1999,
+      "genres": [
+        {
+          "name": "Sci-Fi"
+        },
+        {
+          "name": "Action"
+        }
+      ],
+      "directors": [
+        "Lana Wachowski",
+        "Lilly Wachowski"
+      ]
+    }
+  ],
+  "customers": [
+    {
+      "_id": "C01",
+      "name": "Ada",
+      "city": "London"
+    },
+    {
+      "_id": "C02",
+      "name": "Deniz",
+      "city": "Istanbul"
+    },
+    {
+      "_id": "C03",
+      "name": "Linus",
+      "city": "Helsinki"
+    }
+  ],
+  "orders": [
+    {
+      "_id": 1001,
+      "customer_id": "C01",
+      "order_date": {
+        "$date": "2023-04-01T00:00:00Z"
+      },
+      "status": "shipped",
+      "items": [
+        {
+          "product": "Notebook",
+          "category": "Stationery",
+          "price": 20,
+          "quantity": 3
+        },
+        {
+          "product": "Pen",
+          "category": "Stationery",
+          "price": 5,
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "_id": 1002,
+      "customer_id": "C02",
+      "order_date": {
+        "$date": "2023-04-20T12:00:00Z"
+      },
+      "status": "shipped",
+      "items": [
+        {
+          "product": "Keyboard",
+          "category": "Electronics",
+          "price": 100,
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "_id": 1003,
+      "customer_id": "C01",
+      "order_date": {
+        "$date": "2023-05-01T00:00:00Z"
+      },
+      "status": "shipped",
+      "items": [
+        {
+          "product": "Book",
+          "category": "Books",
+          "price": 30,
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "_id": 1004,
+      "customer_id": "C03",
+      "order_date": {
+        "$date": "2023-04-30T23:59:59Z"
+      },
+      "status": "cancelled",
+      "items": [
+        {
+          "product": "Pen",
+          "category": "Stationery",
+          "price": 5,
+          "quantity": 1
+        }
+      ]
+    }
+  ]
+}

@@ -42,7 +42,8 @@ uv run pytest                             # run the test suite
 python -m venv .venv
 .venv\Scripts\activate          # Windows
 source .venv/bin/activate       # macOS / Linux
-pip install -r module03/requirements.txt -r module04/requirements.txt
+pip install -r module03/requirements.txt -r module04/requirements.txt -r module05/requirements.txt -r module07/requirements.txt
+pip install "mongomock>=4.3,<5"  # offline MongoDB exercise tests
 ```
 
 Then run the commands above without the `uv run` prefix.
@@ -56,11 +57,13 @@ Then run the commands above without the `uv run` prefix.
 | [Module 02](module02/README.md) | Functional programming | imperative vs. functional style, lazy pipelines | `filter`, `map`, `functools.reduce`, lambdas, generators, `itertools` |
 | [Module 03](module03/README.md) | Unit testing | testing a small banking domain in isolation | pytest fixtures, parametrization, `pytest.raises`, pytest-mock, coverage |
 | [Module 04](module04/README.md) | Files and serialization | storing the same data in six formats | `pathlib`, `pickle`, `json`, `csv`, pandas, Protocol Buffers |
+| [Module 05](module05/README.md) | Thread programming | safe shared state, coordination, bounded I/O, CPU work | locks, events, conditions, barriers, queues, futures, process pools, asyncio |
+| [Module 07](module07/README.md) | MongoDB programming | CRUD, schema design, queries, aggregation, indexing | PyMongo, BSON, transactions, AsyncMongoClient, FastAPI |
 
 ## Lecture notes
 
 The slides for the whole course are PDFs in [`lecture-notes/`](lecture-notes). Exercise code is available for
-modules 01–04.
+modules 01–05 and 07.
 
 | Module | Lecture notes | Exercises |
 |---|---|---|
@@ -68,9 +71,9 @@ modules 01–04.
 | 02 | [Functional Programming in Python](lecture-notes/module02-functional.programming.in.python.pdf) | [module02](module02/README.md) |
 | 03 | [Unit Testing in Python Using pytest](lecture-notes/module03-unit.testing.in.python.using.pytest.pdf) | [module03](module03/README.md) |
 | 04 | [File Operations in Python](lecture-notes/module04-file.operations.in.python.pdf) | [module04](module04/README.md) |
-| 05 | [Thread Programming](lecture-notes/module05-thread.programming.pdf) | — |
+| 05 | [Thread Programming](lecture-notes/module05-thread.programming.pdf) | [module05](module05/README.md) |
 | 06 | [Introduction to Software Architectures](lecture-notes/module06-introduction.to.software.architectures.pdf) | — |
-| 07 | [MongoDB Programming in Python](lecture-notes/module07-mongodb.programming.in.python.pdf) | — |
+| 07 | [MongoDB Programming in Python](lecture-notes/module07-mongodb.programming.in.python.pdf) | [module07](module07/README.md) |
 | 08 | [Designing and Implementing RESTful APIs in Python Using Flask and FastAPI](lecture-notes/module08-designing.and.implementing.restful.apis.in.python.using.flask.and.fast.api.pdf) | — |
 | 09 | [Event-Driven Architecture](lecture-notes/module09-event-driven.architecture.pdf) | — |
 | 10 | [Reactive Programming with RxPY](lecture-notes/module10-reactive.programming.rxpy.pdf) | — |
@@ -97,6 +100,14 @@ modules 01–04.
 │   ├── protobuf/               Protocol Buffers examples from the lecture (Section 9)
 │   ├── requirements.txt
 │   └── resources/              files written and read by the exercises
+├── module05/                   threads, coordination, executors, processes, asyncio
+│   ├── resources/              offline ticker fixtures and historical symbol list
+│   └── tests/                  synchronization and HTTP behavior tests
+├── module07/                   MongoDB, BSON, queries, aggregation, async API
+│   ├── compose.yaml            local development replica set
+│   ├── seed.py                 repeatable course data setup
+│   ├── resources/              small MongoDB fixtures in Extended JSON
+│   └── tests/                  offline tests and opt-in real-server integration tests
 ├── pyproject.toml              dependencies and pytest settings
 └── uv.lock                     pinned dependency versions
 ```
@@ -118,8 +129,8 @@ from their own folder, which only works when Python starts from the script.
 
 ### Running the tests
 
-pytest reads its settings from `pyproject.toml`, so it finds the suite in `module03/tests` from anywhere in the
-repository:
+pytest reads its settings from `pyproject.toml`, so it finds the suites in `module03/tests`, `module05/tests`, and
+`module07/tests`. Run from the repository root:
 
 ```bash
 uv run pytest
@@ -132,6 +143,9 @@ uv run pytest --cov=module03/banking --cov-branch --cov-report=term-missing
 ```
 
 Swap in `--cov-report=html` and open `htmlcov/index.html` to browse the same report line by line.
+
+The default suite uses offline data and mocked HTTP/database access. Real MongoDB integration tests are opt-in
+through `MONGODB_TEST_URI`; see [module07/README.md](module07/README.md#tests) for setup and isolation details.
 
 ### Conventions used in the code
 
@@ -221,6 +235,19 @@ output paths are defined once, in [`module04/common.py`](module04/common.py), an
 
 **Full guide:** [module04/README.md](module04/README.md), with file modes, a format-by-format walkthrough, a
 size and type comparison, and how to regenerate the Protocol Buffers code.
+
+### Module 05: Thread programming
+
+Twenty exercises progress from thread lifecycle and reproducible races to locks, coordination primitives,
+executor futures, process pools, and asyncio. HTTP comparisons use fictional offline prices by default;
+`--live` enables bounded public API requests. See [module05/README.md](module05/README.md) for slide mappings,
+expected results, experiments, and tests.
+
+### Module 07: MongoDB programming
+
+Eighteen exercises cover CRUD, transactions, BSON, schema validation, queries, aggregation, indexes, repositories,
+and async access, including a working employee API. The module includes repeatable sample data and a local
+replica-set configuration. See [module07/README.md](module07/README.md) for server setup, exercise order, and tests.
 
 ## Troubleshooting
 

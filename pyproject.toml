@@ -5,6 +5,10 @@ description = "AIN3005: Advanced Python Programming - course exercises"
 readme = "README.md"
 requires-python = ">=3.14"
 dependencies = [
+    "httpx>=0.28,<1",
+    "pymongo>=4.13,<5",
+    "fastapi>=0.115.12,<1",
+    "uvicorn>=0.34,<1",
     "openpyxl",
     "pandas",
     "pytest",
@@ -15,6 +19,7 @@ dependencies = [
 
 [dependency-groups]
 dev = [
+    "mongomock>=4.3,<5",
     "pytest",
     "pytest-cov",
     "pytest-mock",
@@ -22,4 +27,7 @@ dev = [
 
 [tool.pytest.ini_options]
 pythonpath = [".", "module03"]
-testpaths = ["module03/tests"]
+testpaths = ["module03/tests", "module05/tests", "module07/tests"]
+markers = [
+    "mongodb: integration tests requiring MONGODB_TEST_URI (a real MongoDB server)",
+]
