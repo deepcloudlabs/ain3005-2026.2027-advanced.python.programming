@@ -125,7 +125,7 @@ def get_employees_by_identity(identity: str):
                 StatusMessage(
                     status="not_found",
                     message=f"Employee with identity {identity} not found"
-                ).model_dump()
+                ).dict()
             ),
             404,
         )
@@ -208,7 +208,7 @@ def update_employee(identity: str):
                 StatusMessage(
                     status="error",
                     message="No valid fields provided to update"
-                ).model_dump()
+                ).dict()
             ),
             400,
         )
@@ -225,7 +225,7 @@ def update_employee(identity: str):
                 StatusMessage(
                     status="not_found",
                     message=f"Employee with identity {identity} not found"
-                ).model_dump()
+                ).dict()
             ),
             404,
         )
@@ -235,7 +235,7 @@ def update_employee(identity: str):
         StatusMessage(
             status="ok",
             message="Employee updated"
-        ).model_dump()
+        ).dict()
     )
 
 
@@ -257,7 +257,7 @@ def fire_employee(identity: str):
                 StatusMessage(
                     status="not_found",
                     message=f"Employee with identity {identity} not found"
-                ).model_dump()
+                ).dict()
             ),
             404,
         )
